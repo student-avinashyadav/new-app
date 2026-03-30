@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    color: white;
+    text-align: center;
+}
+
+.container {
+    background:pink;
+    color: black;
+    padding: 20px;
+    border-radius: 10px;
+    width: 350px;
+    margin: 50px auto;
+}
+
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.history li {
+    cursor: pointer;
+    color: blue;
+}

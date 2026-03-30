@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dictionary App</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>📖 Dictionary App</h1>
+
+        <div class="search-box">
+            <input type="text" id="wordInput" placeholder="Enter a word...">
+            <button onclick="searchWord()">Search</button>
+        </div>
+
+        <!-- Loading -->
+        <p id="loading" style="display:none;">⏳ Searching...</p>
+
+        <!-- Result -->
+        <div id="result"></div>
+
+        <!-- History -->
+        <div class="history">
+            <h3>Recent Searches</h3>
+            <ul id="historyList"></ul>
+        </div>
+    </div>
+
+</body>
+</html>
